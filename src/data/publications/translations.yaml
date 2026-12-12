@@ -6,9 +6,13 @@ items:
   - type: "Translation"
     languages: ["Korean Edition"]
     title: "American Higher Education since World War II: A History"
+    koreanTitle: "2차대전 이후 미국 고등교육의 역사"
     details:
       - "Original Work: Roger L. Geiger. Princeton University Press, 2021."
-      - "Translated by: TBA, edited and introduced by Jongsik Christian Yi. Gyoyu Books, forthcoming."
+      - "Translated by: Jeong-in Hong, edited and introduced by Jongsik Christian Yi. Gyoyu Books, 2026."
+    links:
+      - label: "View Publisher Site"
+        url: "https://product.kyobobook.co.kr/detail/S000222102082"
 
   - type: "Translation"
     languages: ["Korean Edition"]

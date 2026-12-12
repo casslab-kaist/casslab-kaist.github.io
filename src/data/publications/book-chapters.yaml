@@ -33,6 +33,16 @@ items:
 
   - type: "Book Chapter"
     languages: ["Korean"]
+    title: "China's Science and Technology in 2027: Rise and Future Prospects"
+    koreanTitle: "2027 중국 과학기술의 부상과 미래 전망"
+    details:
+      - "Korea-China Science & Technology Cooperation Center, Korea Economic Research Institute, Jongsik Christian Yi, et al. HadA, 2026."
+    links:
+      - label: "View Publisher Site"
+        url: "https://product.kyobobook.co.kr/detail/S000222125774"
+
+  - type: "Book Chapter"
+    languages: ["Korean"]
     title: "Animals, Environments, and the History of Science in Korea"
     koreanTitle: "동물, 환경, 그리고 한국 과학사"
     details:

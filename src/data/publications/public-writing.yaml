@@ -3,6 +3,16 @@
 title: "Public Writings"
 order: 6
 items:
+  - type: "Op-ed"
+    languages: ["Korean"]
+    title: "How China's West Became a \"Low-Carbon Frontier\" for the East"
+    koreanTitle: "중국 서부는 어떻게 동부를 위한 ‘저탄소 변방’이 되었나"
+    details:
+      - "Jongsik Christian Yi. Hankyoreh, December 11, 2026."
+    links:
+      - label: "View Online"
+        url: "https://www.hani.co.kr/arti/opinion/column/1291522.html"
+
   - type: "Public Talk"
     languages: ["Korean"]
     title: "On Red Revolution, Green Revolution (Sigrid Schmalzer 2016)"
